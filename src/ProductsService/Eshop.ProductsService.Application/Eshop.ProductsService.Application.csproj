@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="16.0.0" />
+    <PackageReference Include="MediatR" Version="14.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="ProductFeature\GetProducts\" />
+    <Folder Include="ProductFeature\DeleteProduct\" />
+    <Folder Include="ProductFeature\UpdateProduct\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Eshop.ProductsService.Core\Eshop.ProductsService.Core.csproj" />
+    <ProjectReference Include="..\Eshop.ProductsService.Infrastructure\Eshop.ProductsService.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
